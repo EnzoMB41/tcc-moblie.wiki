@@ -1,6 +1,6 @@
 # 1. Discoffe — Wiki do Aplicativo
 
-## Introdução
+## 1.1. Introdução
 
 A **Discoffe** é um projeto vai que apresenta uma cafeteria com uma proposta diferenciada: unir o ambiente de uma cafeteria com a energia e a diversão de uma discoteca.
 
@@ -11,13 +11,13 @@ O aplicativo funciona como uma vitrine digital, permitindo que os usuários conh
 <img width="440" height="500" alt="image" src="https://github.com/user-attachments/assets/d262051d-ae84-4816-85a4-b9827e22cc5d" />
 
 
-## Objetivo do Aplicativo
+## 1.2. Objetivo do Aplicativo
 
 O principal objetivo do aplicativo é facilitar o acesso às informações da Discoffe e divulgar o jogo ReHarmonia, criando uma conexão entre a cafeteria e o universo do jogo.
 
 O aplicativo foi planejado para oferecer uma navegação simples, com uma interface visual que acompanha a identidade da marca. Dessa forma, os usuários conseguem acessar as diferentes seções e conhecer melhor a proposta do projeto.
 
-## Sobre a Documentação
+## 1.3. Sobre a Documentação
 
 Esta Wiki apresenta o processo de desenvolvimento do aplicativo Discoffe, explicando sua estrutura, as tecnologias utilizadas e o funcionamento das principais telas.
 
