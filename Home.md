@@ -2,7 +2,7 @@
 
 ## 1.1. Introdução
 
-A **Discoffe** é um projeto vai que apresenta uma cafeteria com uma proposta diferenciada: unir o ambiente de uma cafeteria com a energia e a diversão de uma discoteca.
+A **Discoffe** é um projeto que apresenta uma cafeteria com uma proposta diferenciada: unir o ambiente de uma cafeteria com a energia e a diversão de uma discoteca.
 
 Para complementar essa proposta, foi desenvolvido um aplicativo mobile utilizando **Flutter e Dart**, com o objetivo de divulgar a marca, apresentar seus produtos e oferecer informações sobre o jogo **ReHarmonia**, que faz parte do mesmo projeto.
 
